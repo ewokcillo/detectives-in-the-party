@@ -303,19 +303,27 @@ def render_card(player, victim, font_bold_path, font_reg_path):
         h = bbox[3] - bbox[1] if bbox else p_size
         curr_y += h + int(p_size * 0.15)
         
-    # 3. DRAW "TU OBJETIVO" LABEL
-    title_font = ImageFont.truetype(font_bold_path, 24)
-    draw.text((366, 640), "TU OBJETIVO SE DEFINE COMO:", font=title_font, fill=color_crimson, anchor="mt")
-    
+    # 3. DRAW "LA PISTA PARA ENCONTRAR A TU OBJETIVO ES:" LABEL
+    # We shift this slightly down (y=670 instead of y=640) to prevent crowding below the center D20.
+    title_text = "LA PISTA PARA ENCONTRAR A TU OBJETIVO ES:"
+    title_font_size = 22
+    title_font = ImageFont.truetype(font_bold_path, title_font_size)
+    while title_font.getlength(title_text) > 580 and title_font_size > 14:
+        title_font_size -= 1
+        title_font = ImageFont.truetype(font_bold_path, title_font_size)
+
+    draw.text((366, 670), title_text, font=title_font, fill=color_crimson, anchor="mt")
+
     # 4. DRAW VICTIM'S CLUE (BOTTOM HALF)
     v_clue = victim['clue_clean']
+    # We reduce max_height to 300 to accommodate the lower title starting position and keep a nice balance.
     v_font, v_lines, v_height, v_size = get_best_font_and_lines(
-        v_clue, font_reg_path, max_width=580, max_height=320, max_font_size=24, min_font_size=12
+        v_clue, font_reg_path, max_width=580, max_height=300, max_font_size=24, min_font_size=12
     )
-    
-    # Vertical centering in bottom half (y: 690 to 1040)
-    top_y_bottom = 690
-    bottom_y_bottom = 1040
+
+    # Vertical centering in bottom half (y: 715 to 1050)
+    top_y_bottom = 715
+    bottom_y_bottom = 1050
     usable_height_bottom = bottom_y_bottom - top_y_bottom
     start_y_bottom = top_y_bottom + (usable_height_bottom - v_height) // 2
     
