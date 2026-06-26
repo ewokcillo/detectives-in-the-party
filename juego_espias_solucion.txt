@@ -1,0 +1,180 @@
+=========================================================================
+               REGISTRO CONFIDENCIAL DE LA RED DE ESPIAS
+                       Boda de María & Diego
+=========================================================================
+
+Este documento contiene el orden exacto de los objetivos del juego.
+Úsalo durante el banquete para verificar el estado de la red o resolver disputas.
+Para ganar, un espía debe encontrar a 10 personas consecutivas de la cadena.
+
+Número total de agentes: 54
+Violaciones de restricciones de ciudad: 0 (Ideal: 0)
+
+CADENA COMPLETA DE OBJETIVOS (Círculo cerrado):
+-------------------------------------------------------------------------
+[01] Manel (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Marta con la pista: "En mi lista de ligues hay dos que también están en la lista de la novia."
+
+[02] Marta (vibe: Santander, conoció: Madrid)
+     -> Busca a: Karim con la pista: "Molesto más que diego"
+
+[03] Karim (vibe: Ceuta, conoció: Cuenta)
+     -> Busca a: Iñigo Garmendia con la pista: "Invisible cuando no me miran"
+
+[04] Iñigo Garmendia (vibe: Madrid, conoció: Madrid)
+     -> Busca a: Piluca con la pista: "Sóc la tia profe"
+
+[05] Piluca (vibe: Barcelona, conoció: Maó)
+     -> Busca a: Diana Lopez Coello con la pista: "Comento muchas etarras al escribor."
+
+[06] Diana Lopez Coello (vibe: Madrid, conoció: Madrid)
+     -> Busca a: Ferran Buireu con la pista: "Yo le di un pelotazo en los huevos a Sergi... varias veces"
+
+[07] Ferran Buireu (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Alicia con la pista: "Me chupo el codo"
+
+[08] Alicia (vibe: Rota, centro del universo, conoció: Sevilla)
+     -> Busca a: Alícia (mare nuvia) con la pista: "M'agrada passar desapercebuda"
+
+[09] Alícia (mare nuvia) (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Ester con la pista: "De joven mi sueño era abrir un host club (pseudoputiclub masculino japonés) en mi ciudad natal"
+
+[10] Ester (vibe: Valencia, conoció: Mahón)
+     -> Busca a: Aida Peiró con la pista: "Puc pixar-me de riure mentre jugo a rugbi subaquàtic"
+
+[11] Aida Peiró (vibe: Vallirana, conoció: Barcelona)
+     -> Busca a: Quique con la pista: "En verdad soy agente secreto de la UCO...."
+
+[12] Quique (vibe: En Alaior City, conoció: A la novia casi la vi nacer..... Me tocó hacer de ambulancia. Imagina....)
+     -> Busca a: Albert con la pista: "El Killer haciendo allioli i jugador de rugby subaquatico"
+
+[13] Albert (vibe: Vallirana, conoció: Barcelona)
+     -> Busca a: Sergio Soto con la pista: "Compartí habitación con Macho Machito"
+
+[14] Sergio Soto (vibe: Rota, conoció: Sevilla)
+     -> Busca a: Maldini con la pista: "Catedrático de los Nintendo"
+
+[15] Maldini (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Marc con la pista: "Puedo encender un mechero con el pie."
+
+[16] Marc (vibe: Mahon, conoció: Mahon)
+     -> Busca a: Laura Sellarès Crous con la pista: "Cocino el mejor pastel de zanahoria del mundo"
+
+[17] Laura Sellarès Crous (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Mariquilla con la pista: "Estaba en el balcón donde Diego cagó"
+
+[18] Mariquilla (vibe: Sevilla, conoció: Sevilla)
+     -> Busca a: George? con la pista: "He visto a Diego con los pantalones bajados en pleno centro de Barcelona"
+
+[19] George? (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Juan Manuel Nieto Moreno con la pista: "Le di la mano a Diego mientras cargaba para que no se sintiera solo"
+
+[20] Juan Manuel Nieto Moreno (vibe: Chiclana de la Frontera, conoció: Sevilla)
+     -> Busca a: Fernando con la pista: "Soy testigo de la invocación de Manuel y he vivenciado el último episodio violento de Diego"
+
+[21] Fernando (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Mireia con la pista: "me gusta el Lego 🤓"
+
+[22] Mireia (vibe: Es Castell, conoció: a María en Maó y a Diego en Madrid)
+     -> Busca a: Manoli con la pista: "Operr de fimosis a Diego"
+
+[23] Manoli (vibe: Ceuta, conoció: Cruta)
+     -> Busca a: Alba con la pista: "Gran habilidad recogiendo objetos con los piés."
+
+[24] Alba (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Jane con la pista: "Puedo cantar en gaelico"
+
+[25] Jane (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Marc con la pista: "Me comí 3 kebabs seguidos (cuando era joven)"
+
+[26] Marc (vibe: Barcelona, conoció: Maó i Barcelona)
+     -> Busca a: Carmen Ana con la pista: "Soy muy madre de todos mis amigos =)"
+
+[27] Carmen Ana (vibe: Cádiz, conoció: Sevilla)
+     -> Busca a: Kramerio Del Corral Garcío con la pista: "No sé hacer punto de cruz, pero soy un profesional devorando una lata de fabada litoral de kilo directamente del bote (a altas horas de la madrugada)"
+
+[28] Kramerio Del Corral Garcío (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Victor con la pista: "Me pusieron 8 puntos por culpa de una cerveza"
+
+[29] Victor (vibe: Barcelona, conoció: Menorca)
+     -> Busca a: Esperanza con la pista: "Aún estoy traumatizada con la historia que me contó Diego el día que le conocí"
+
+[30] Esperanza (vibe: Chiclana, conoció: Mallorca)
+     -> Busca a: Jacobo con la pista: "En nada navidad !!"
+
+[31] Jacobo (vibe: Santander, conoció: Madrid)
+     -> Busca a: Maties con la pista: "No tengo ninguna articulacion entera"
+
+[32] Maties (vibe: Hospitalet de Llobregat, conoció: Barcelona 🫪)
+     -> Busca a: Lamine con la pista: "Caminé por el desierto durante 4 días y sin comida."
+
+[33] Lamine (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Joan Tortosa con la pista: "Soc Cavaller de la Neu i tinc la Creu de Guillem Tell, amb diplomes per certificar-ho"
+
+[34] Joan Tortosa (vibe: Entre Barcelona, Binixiquer i Vimbodí, conoció: A la inhòspita ciutat de Madrid)
+     -> Busca a: Rafita con la pista: "Soy el primo. Nos perdimos en las dunas de Chegaga por ejemplo, y volvimos para la cena. Todo un logro😅"
+
+[35] Rafita (vibe: Ceuta, conoció: En Ceuta)
+     -> Busca a: Josep Maria Fullola con la pista: "Fuí profe de Prehistoria de su madre en la universidad"
+
+[36] Josep Maria Fullola (vibe: Barcelona, conoció: En Maó, a la novia.)
+     -> Busca a: Amieva? con la pista: "Tengo el pito del grosor de un boli bic"
+
+[37] Amieva? (vibe: Ana sebtaui, conoció: Sardañola del Penedés (7 Colinas))
+     -> Busca a: Franmi con la pista: "Diego me hace Bulling"
+
+[38] Franmi (vibe: Mallorca, conoció: Ceuta)
+     -> Busca a: Ramon Micó con la pista: "No tengo campanilla en la garganta"
+
+[39] Ramon Micó (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Sonia con la pista: "Molesto a Karim por todo lo que molesta a los demás"
+
+[40] Sonia (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Isaak con la pista: "Soy capaz de comerme 400 croquetas de mi madre!!!"
+
+[41] Isaak (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Paola con la pista: "Estuve horas encerrada en Gibraltar por aviso de bomba"
+
+[42] Paola (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Yolanda RE con la pista: "Me refregé tanto con Ari que le pegué la regla, Maldi estaba en la cama de alado... XD"
+
+[43] Yolanda RE (vibe: Santako, conoció: Barna)
+     -> Busca a: Ale con la pista: "En una carrera se me rajó el pantalón y fui la mitad del recorrido con medio culo al aire."
+
+[44] Ale (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Sara Ribas con la pista: "Em vaig empassar la primera dent que em va caure menjant una poma amb 4 anys."
+
+[45] Sara Ribas (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Apoli con la pista: "Diego cagó en el salón de nuestra casa donde viviamos de estudiantes. Lo hizo en dos ocasiones delante de mis invitados a mi cumpleaños. Lo hizo un año y como fué muy gracioso, al año siguiente repitió la hazaña"
+
+[46] Apoli (vibe: Malaga, conoció: Sevilla)
+     -> Busca a: Irene Ortiz con la pista: ""Entrenador, vull jugar a bàsquet!" (Hisashi Mitsui lover)"
+
+[47] Irene Ortiz (vibe: Barcelona, conoció: En Santako (Bcn))
+     -> Busca a: Ona Garcia-Argüelles Fortuny con la pista: "[Misterioso agente de Menorca que conoció a los novios en Menorca. ¡Pregúntale por su nombre: Ona Garcia-Argüelles Fortuny!]"
+
+[48] Ona Garcia-Argüelles Fortuny (vibe: Menorca, conoció: Menorca)
+     -> Busca a: Eulalia con la pista: "Tuve a mi hasmter muerto en el congelador 2 años"
+
+[49] Eulalia (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Korben Dallas con la pista: "He conocido a mucha gente famosa"
+
+[50] Korben Dallas (vibe: Cadiz/Gadir, conoció: Ceuta/Septa)
+     -> Busca a: Alba con la pista: "Jo seré el futur rei dels pirateeeees!!!"
+
+[51] Alba (vibe: Barcelona, conoció: Santako (BCN) (aunque es mentira, te conocí en Madrid xD))
+     -> Busca a: Rocío con la pista: "Me abrí dos veces la barbilla de pequeña."
+
+[52] Rocío (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Joan Ruiz de Azúa con la pista: "Doblar la lengua y que se quede enganxada a voluntad."
+
+[53] Joan Ruiz de Azúa (vibe: Barcelona, conoció: Barcelona)
+     -> Busca a: Patricia con la pista: "Sigo nadando 🏊‍♀️"
+
+[54] Patricia (vibe: Ceuta, conoció: Ceuta)
+     -> Busca a: Manel con la pista: "Excampeón juvenil de eructos"
+
+
+=========================================================================
+                       ¡SUERTE A LOS CONTRAYENTES!
+=========================================================================
